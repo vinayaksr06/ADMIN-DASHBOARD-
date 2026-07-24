@@ -1,0 +1,187 @@
+.navbar{
+height:85px;
+background:#1b1b1b;
+border-bottom:1px solid rgba(212,175,55,.15);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 30px;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.nav-left h2{
+margin:0;
+font-size:28px;
+font-weight:700;
+color:#ffffff;
+}
+
+.nav-left p{
+margin-top:6px;
+font-size:14px;
+color:#b5b5b5;
+}
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:18px;
+}
+
+.search-box{
+width:300px;
+height:46px;
+background:#111111;
+border:1px solid rgba(212,175,55,.2);
+border-radius:30px;
+display:flex;
+align-items:center;
+padding:0 18px;
+gap:12px;
+transition:.3s;
+}
+
+.search-box:hover,
+.search-box:focus-within{
+border-color:#d4af37;
+box-shadow:0 0 15px rgba(212,175,55,.15);
+}
+
+.search-icon,
+.search-box svg{
+color:#d4af37;
+font-size:15px;
+}
+
+.search-box input{
+flex:1;
+border:none;
+outline:none;
+background:transparent;
+color:#ffffff;
+font-size:14px;
+}
+
+.search-box input::placeholder{
+color:#888;
+}
+
+.icon-btn{
+width:46px;
+height:46px;
+background:#111111;
+border:1px solid rgba(212,175,55,.15);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+cursor:pointer;
+position:relative;
+color:#ffffff;
+transition:.3s;
+}
+
+.icon-btn:hover{
+background:#d4af37;
+color:#111111;
+transform:translateY(-2px);
+}
+
+.badge{
+position:absolute;
+top:-3px;
+right:-3px;
+width:18px;
+height:18px;
+background:#e53935;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:10px;
+font-weight:700;
+color:#fff;
+}
+
+.profile{
+display:flex;
+align-items:center;
+gap:12px;
+padding:8px 14px;
+background:#111111;
+border:1px solid rgba(212,175,55,.15);
+border-radius:40px;
+transition:.3s;
+}
+
+.profile:hover{
+border-color:#d4af37;
+}
+
+.profile img{
+width:48px;
+height:48px;
+border-radius:50%;
+border:2px solid #d4af37;
+object-fit:cover;
+}
+
+.profile-info h4{
+margin:0;
+font-size:15px;
+color:#ffffff;
+}
+
+.profile-info p{
+margin-top:3px;
+font-size:12px;
+color:#aaaaaa;
+}
+
+@media(max-width:992px){
+
+.search-box{
+display:none;
+}
+
+.nav-left p{
+display:none;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+padding:0 18px;
+}
+
+.nav-left h2{
+font-size:22px;
+}
+
+.profile-info{
+display:none;
+}
+
+}
+
+@media(max-width:576px){
+
+.icon-btn{
+width:42px;
+height:42px;
+}
+
+.profile{
+padding:6px;
+}
+
+.profile img{
+width:42px;
+height:42px;
+}
+
+}

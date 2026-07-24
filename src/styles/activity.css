@@ -1,0 +1,104 @@
+.activity-card{
+background:#1b1b1b;
+border:1px solid rgba(212,175,55,.18);
+border-radius:18px;
+padding:24px;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.activity-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.activity-header h3{
+margin:0;
+font-size:22px;
+color:#fff;
+}
+
+.activity-header span{
+background:#d4af37;
+color:#111;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:600;
+}
+
+.activity-item{
+display:flex;
+gap:16px;
+align-items:flex-start;
+padding:18px 0;
+border-bottom:1px solid #2d2d2d;
+transition:.3s;
+}
+
+.activity-item:last-child{
+border-bottom:none;
+}
+
+.activity-item:hover{
+transform:translateX(5px);
+}
+
+.activity-dot{
+width:12px;
+height:12px;
+border-radius:50%;
+margin-top:8px;
+flex-shrink:0;
+}
+
+.booking{
+background:#d4af37;
+}
+
+.checkin{
+background:#2ecc71;
+}
+
+.cleaning{
+background:#e74c3c;
+}
+
+.customer{
+background:#3498db;
+}
+
+.activity-content{
+flex:1;
+}
+
+.activity-content p{
+margin:0;
+color:#fff;
+font-size:15px;
+line-height:1.5;
+}
+
+.activity-content small{
+display:block;
+margin-top:8px;
+color:#a5a5a5;
+font-size:12px;
+}
+
+@media(max-width:768px){
+
+.activity-card{
+padding:18px;
+}
+
+.activity-item{
+gap:12px;
+}
+
+.activity-content p{
+font-size:14px;
+}
+
+}

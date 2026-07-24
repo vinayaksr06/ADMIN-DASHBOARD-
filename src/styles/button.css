@@ -1,0 +1,45 @@
+.custom-btn{
+background:linear-gradient(135deg,#d4af37,#f5d76e);
+color:#111;
+border:none;
+outline:none;
+padding:12px 24px;
+border-radius:10px;
+font-size:15px;
+font-weight:700;
+cursor:pointer;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+transition:.3s ease;
+box-shadow:0 6px 18px rgba(212,175,55,.35);
+}
+
+.custom-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(212,175,55,.45);
+background:linear-gradient(135deg,#f5d76e,#d4af37);
+}
+
+.custom-btn:active{
+transform:scale(.98);
+}
+
+.custom-btn:disabled{
+background:#555;
+color:#bbb;
+cursor:not-allowed;
+box-shadow:none;
+transform:none;
+}
+
+@media(max-width:768px){
+
+.custom-btn{
+width:100%;
+padding:12px 18px;
+font-size:14px;
+}
+
+}
